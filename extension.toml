@@ -1,0 +1,15 @@
+id = "dmrun"
+name = "DreamMaker (DMRun)"
+version = "0.1.0"
+schema_version = 1
+authors = ["DMRun Contributors <dev@dmrun.org>"]
+description = "DreamMaker (DM) language support powered by DMRun's native Rust dmrun-lsp (diagnostics, completion, hover sprites, go-to-definition, references, rename, semantic tokens, auto SS13 -D CBT)."
+repository = "https://github.com/sernseek/zed-dmrun"
+
+[grammars.dm]
+repository = "https://github.com/FeudeyTF/tree-sitter-dm"
+rev = "4f7e44cff1045a200f1f38734c866112ffa99134"
+
+[language_servers.dmrun-lsp]
+name = "DMRun Language Server"
+languages = ["DreamMaker"]
