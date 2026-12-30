@@ -1,6 +1,6 @@
 id = "dmrun"
 name = "DreamMaker (DMRun)"
-version = "0.2.2"
+version = "0.2.3"
 schema_version = 1
 authors = ["DMRun Contributors <dev@dmrun.org>"]
 description = "DreamMaker (DM) language support powered by DMRun's native Rust dmrun-lsp (diagnostics, completion, hover sprites, go-to-definition, references, rename, semantic tokens, auto SS13 -D CBT)."
